@@ -1,0 +1,174 @@
+@import url("https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500&family=Roboto:wght@500;700&display=swap");
+
+:root {
+  --primary: #335584;
+  --secondary: #2B2735;
+  --green: #39c442;
+  --blue: #3b67ce;
+  --dark: #2B2735;
+  --cover-bg: #F9FAFB;
+  --section-padding: 70px 10%;
+  --section-padding-one-sens: 10%;
+  --section-padding-left-right: 10%;
+  --top-section: 70px;
+  --white: #fff;
+  --boutton-radius: 15px;
+  --radius-medium: 15px;
+  --card-padding: 20px;
+  --gray-100: #e3e6ed;
+  --gray-200: #ACACAC;
+  --gray-300: #989898;
+  --gray-400: #848484;
+  --gray-500: #717171;
+  --gray-600: #5F5F5F;
+  --gray-700: #4D4D4D;
+  --gray-800: #3C3C3C;
+  --gray-900: #0F172A;
+  --rgba-one: 51, 85, 132;
+  --grid-gap: 8px;
+  --titre-padding-bottom: 40px;
+  --shadow: 0 0.125rem 0.25rem rgba(0, 0, 0, 0.075);
+  --paragraphe-line-height: 26px;
+  --btn-height: 46px;
+  --btn-padding: 0 30px;
+}
+* {
+  padding: 0;
+  margin: 0;
+}
+body {
+  font-family: "Montserrat", sans-serif;
+  color: var(--gray-400);
+  background-color: var(--cover-bg);
+}
+h2,
+h3,
+h4,
+h5,
+h6 {
+  color: var(--dark);
+}
+h3 {
+  font-size: 1em;
+}
+.section-titre {
+  padding-bottom: var(--titre-padding-bottom);
+}
+.top-padding {
+  padding-top: var(--top-section);
+}
+.section-titre span {
+  color: var(--primary);
+  font-weight: 400;
+}
+.section-titre h2 {
+  font-size: 2em;
+}
+.flex {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.grid-deux {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: var(--grid-gap);
+}
+.grid-trois {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--grid-gap);
+}
+.grid-quatre {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: var(--grid-gap);
+}
+.grid-cinq {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: var(--grid-gap);
+}
+/** Catalogue section **/
+.catalogue-section {
+  padding: var(--section-padding);
+}
+/* Carte produit */
+.produit-card {
+  background: var(--white);
+  border: 1px solid var(--produit-card-border-color);
+  margin: 0 auto;
+  border-radius: 10px;
+  overflow: hidden;
+  transition: all 0.3s ease;
+}
+/* Effet Hover */
+.produit-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
+}
+/* Image centrée */
+.produit-card img {
+  display: block;
+  border-radius: 15px;
+  width: 70%;
+  margin: 20px auto;
+}
+/* Zone texte */
+.produit-card-content {
+  padding: 20px;
+}
+.produit-card-content h3 {
+  font-size: 1em;
+}
+.produit-card-content p {
+  color: var(--gray-200);
+}
+.produit-card-content .categories,
+.produit-card-content p,
+.produit-card-content .categorie,
+.prix-section {
+  margin-bottom: 10px;
+  display: block;
+}
+.produit-card-content .categories a {
+  text-decoration: none;
+  color: var(--gray-400);
+  display: inline-block;
+  padding: 4px 10px;
+  border: 1px solid var(--gray-100);
+  border-radius: 6px;
+  font-size: 12px;
+}
+.produit-card-content .categories a:hover {
+  color: var(--white);
+  background: var(--primary);
+  border-color: var(--primary);
+  transition: 1s;
+}
+.produit-card-content .prix {
+  margin-bottom: 20px;
+  font-size: .9em;
+  font-weight: bold;
+  color: var(--primary);
+}
+.produit-card-content .promo {
+  color: var(--gray-100);
+  text-decoration: line-through;
+}
+.produit-card-content .bouton {
+  display: block;
+  text-align: center;
+  width: max-content;
+  padding: 12px;
+  border: none;
+  background: var(--primary);
+  text-decoration: none;
+  color: var(--white);
+  font-size: 16px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+.produit-card-content .bouton:hover {
+  background: var(--primary);
+}
